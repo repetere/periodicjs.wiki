@@ -1,5 +1,7 @@
+* [Home](https://github.com/typesettin/periodicjs/wiki)
 * [Getting Started](https://github.com/typesettin/periodicjs/wiki/Getting-Started)
-* [Installation & Upgrades](https://github.com/typesettin/periodicjs/wiki/Installation-&-Upgrades)
+* * [Installation](https://github.com/typesettin/periodicjs/wiki/Getting-Started#install-with-npm)
+* * [Upgrades](https://github.com/typesettin/periodicjs/wiki/Getting-Started#upgrading-periodic)
 * [Content & Data](https://github.com/typesettin/periodicjs/wiki/Content-&-Data) 
 * [Themes](https://github.com/typesettin/periodicjs/wiki/Themes)
 * [Extensions](https://github.com/typesettin/periodicjs/wiki/Extensions)
