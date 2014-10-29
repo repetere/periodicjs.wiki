@@ -1,4 +1,4 @@
-## Periodic is software used to build data driven applications. 
+## Periodic is software suite used to build data driven applications. 
 
 The platform is 100% open source and composed from extremely modular components that enable creating bespoke [Node.js](nodejs.org)/[Express](expressjs.com)/[MongoDB](http://www.mongodb.org/) based applications efficiently with new or existing themes and extensions.
 
