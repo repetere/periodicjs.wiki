@@ -1,6 +1,6 @@
 ## Periodic is software suite used to build data driven applications. 
 
-The platform is 100% open source and composed from extremely modular components that enable creating bespoke [Node.js](nodejs.org)/[Express](expressjs.com)/[MongoDB](http://www.mongodb.org/) based applications efficiently with new or existing themes and extensions.
+The platform is 100% open source and composed from extremely modular components that enable creating bespoke [Node.js](nodejs.org)/[Express](expressjs.com)/[MongoDB](http://www.mongodb.org/) based applications efficiently with new or existing themes and extensions
 
 ### What can I build with Periodic?
 The platform is built with the UNIX / small utility / modular application design philosophy in mind. Content creators, developers, software engineers and entrepreneurs are encouraged to build large robust applications by integrating small single purposed extensions.
@@ -13,7 +13,7 @@ Applications built with Periodic range from simple blogs, complicated enterprise
 
 ### What's included?
 * **Flexible information hierarchy & data model**  
-    Efficiently create custom content items and groupings, with custom content types and additional data attributes
+    Efficiently create custom content items and groupings, with custom content types and additional data attributes, scheduled content, reversion history and track changes
 * **Theming & unrestrictive layouts**  
     Override application functionality with framework friendly, design library agnostic custom themes.
 * **Modular & infinitely extendible**  
@@ -22,3 +22,8 @@ Applications built with Periodic range from simple blogs, complicated enterprise
     Quickly deploy and manage instances with PM2. Cloud friendly and create edge nodes, read only and private content management instances. 
 
 [Get started with your first Periodic Application](https://github.com/typesettin/periodicjs/wiki/Getting-Started)
+
+| ![Install home](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/install-start-screen.png) | ![Admin home](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-content-dropdown.png) | ![New Item](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-item-new-2.png) | ![review revision](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-review-revisions-collection.png) |
+|---------------|----------------|--------------------|-----------------|
+| ![View default](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/view-default.png) | ![Settings](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-settings-periodic.png) | ![Edit Collection](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-collection.png) | ![View home](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/view-home.png) |
+| ![list extensions](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-extensions.png) | ![search extensions](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-extensions-install.png) | ![new theme install modal](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-themes-install-modal.png) | ![assets](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-collection-assets-list.png) |
