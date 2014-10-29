@@ -1,11 +1,12 @@
+# Quick Start Guide
+Periodic requires Node.js, MongoDB and [PM2](https://github.com/Unitech/pm2) for running the application, for development you need nodemon.
+The easiest way to install Periodic is via NPM, when installed via NPM, unlike most node modules, Periodic attempts to install into a application folder, instead of node_modules.
+
 [Install with NPM](https://github.com/typesettin/periodicjs/wiki/Getting-Started#install-with-npm) - 
 [Installation](https://github.com/typesettin/periodicjs/wiki/Getting-Started#installation) - 
 [Upgrading Periodic](https://github.com/typesettin/periodicjs/wiki/Getting-Started#upgrading-periodic)
 ***
 
-# Quick Start Guide
-Periodic requires Node.js, MongoDB and [PM2](https://github.com/Unitech/pm2) for running the application, for development you need nodemon.
-The easiest way to install Periodic is via NPM, when installed via NPM, unlike most node modules, Periodic attempts to install into a application folder, instead of node_modules.
 
 ## Install with NPM
 ```
