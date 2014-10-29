@@ -1,6 +1,25 @@
 # Modular Content Management & Data Model
-The efficiency of building content and data driven applications with Periodic stems from
+Periodic is build on a data model that's designed to easily group content items and add data attributes to support information architectures that vary from traditional web publishing, podcasting, blogging, e-commerce, social networking, and mobile application.
 
+Periodic's content is organized into three different categories: Content Entities, Content Taxonomy, and Content Types.
+
+## Content Entities
+
+### Items
+
+### Collections
+
+### Compilations
+
+## Content Taxonomy
+
+### Tags
+
+### Categories
+
+## Content Types
+ 
+### Content Type Attributes
 * **Entities**
 	* **Items**
 	  * Items are the base content entity, when used in conjunction with content types you can define new types of items with additional custom fields.
