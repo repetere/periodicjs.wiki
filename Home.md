@@ -11,4 +11,14 @@ The information architecture possibilities are limitless, and the use of additio
 
 Applications built with Periodic range from simple blogs, complicated enterprise media publications, mobile application datastores, e-commerce platforms and more.
 
+### What's included?
+* **Flexible information hierarchy & data model**  
+    Efficiently create custom content items and groupings, with custom content types and additional data attributes
+* **Theming & unrestrictive layouts**  
+    Override application functionality with framework friendly, design library agnostic custom themes.
+* **Modular & infinitely extendible**  
+    Add extensions, node modules and more functionality with ease. 
+* **High Scalable, Deployment & Enterprise Friendly**  
+    Quickly deploy and manage instances with PM2. Cloud friendly and create edge nodes, read only and private content management instances. 
+
 [Get started with your first Periodic Application](https://github.com/typesettin/periodicjs/wiki/Getting-Started)
