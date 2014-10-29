@@ -22,3 +22,12 @@ The efficiency of building content and data driven applications with Periodic st
 		* Content Types are collections of additional attributes that can be added to Entities and Attributes.
 		* Content Types can be used to create "podcasts", "images", "slideshows", "listicles", "videos" and more by adding additional properties to items, collections, assets, tags and categories.
 
+## Content Management
+### Admin login
+![Login Extension](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-login-screen.png)
+
+### Creating Content
+![Admin Home Screen and Content Download](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-content-dropdown.png)
+
+![New Items](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/admin-item-new-2.png)
+
