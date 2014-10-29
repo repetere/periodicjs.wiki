@@ -46,4 +46,4 @@ $ grunt watch
 ##API
 
 
-###[*FULL API DOCUMENTATION*](https://github.com/typesettin/typesettin/periodicjs/blob/master/doc/api.md)
+###[*FULL API DOCUMENTATION*](https://github.com/typesettin/periodicjs/blob/master/doc/api.md)
