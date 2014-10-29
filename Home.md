@@ -5,6 +5,7 @@ The platform is 100% open sourced, built on top of extremely modular components.
 
 This wiki serves as the documentation home base for the project.
 
+
 ### What can I build with Periodic
 The platform is built with the UNIX / small utility / modular application design philosophy in mind. Content creators, developers, software engineers and entrepreneurs are encouraged to build large robust applications by integrating small single purposed extensions.
 
@@ -12,3 +13,4 @@ Periodic is a curated (not opinionated) workflow, that has an extremely malleabl
 
 Applications built with Periodic range from simple blogs, complicated enterprise media publications, mobile application datastore, e-commerce platforms and more.
 
+[Get started with your first Periodic Application](https://github.com/typesettin/periodicjs/wiki/Getting-Started)
