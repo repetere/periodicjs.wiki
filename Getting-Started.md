@@ -1,18 +1,26 @@
 # Quick Start Guide
-Periodic requires Node.js, MongoDB and PM2 for running the application, for development you need nodemon.
+Periodic requires Node.js, MongoDB and [PM2](https://github.com/Unitech/pm2) for running the application, for development you need nodemon.
 The easiest way to install Periodic is via NPM, when installed via NPM, unlike most node modules, Periodic attempts to install into a application folder, instead of node_modules.
 
 ## Install with NPM
 ```
 $ mkdir mywebapp && mywebapp
-$ npm install pm2 -g #for running the application
-$ npm install nodemon -g #for extention and module development
+$ npm install pm2 -g 
+$ npm install nodemon -g 
 $ npm install periodicjs@latest --prefix ./
 $ cd periodicjs
-$ sudo mongod # you need mongo running
-$ npm start #this starts the pm2 daemon process
-$ open http://localhost:8786 #opens your browser to Periodic running on port 8786
+$ sudo mongod 
+$ npm start 
+$ open http://localhost:8786 
 ```
+> * **$ mkdir mywebapp && mywebapp** # make a directory for you web application
+> * **$ npm install pm2 -g** # [PM2](https://github.com/Unitech/pm2) is used for running the application
+> * **$ npm install nodemon -g** # [nodemon](http://nodemon.io/) for extention and module development
+> * **$ npm install periodicjs@latest --prefix ./** # "@latest" can be replaced with a specific version, "--prefix ./" some linux distros by default install node modules in your user's home directory, this npm configuration option specifies that periodic should be installed in the current directory
+> * **$ cd periodicjs** # switch to the Periodic app
+> * **$ sudo mongod** # start MongoDB, you need mongo running
+> * **$ npm start** #this starts the pm2 daemon process (for development use '$ npm run nd')
+> * **$ open http://localhost:8786** # opens your browser to Periodic running on port 8786
 
 By default, Periodic runs on port 8786, this can be configured in `/path/to/mywebapp/periodicjs/content/config/config.json` environment specific configurations are in `periodicjs/content/config/environment/[name of environment].json`.
 
@@ -43,3 +51,13 @@ The **Admin** extension adds advanced Content Management Functionality (like sch
 |----------------------|-------------------------|
 | ![installed with admin home](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/view-home.png)| ![installed without admin](https://raw.githubusercontent.com/typesettin/wiki-resources/master/images/periodic/view-default.png) |
 
+## Upgrading Periodic
+The easiest way to upgrade periodic is to install via NPM
+```
+$ cd /path/to/mywebapp 
+$ npm install periodicjs@latest --prefix ./ 
+```
+> * **$ cd /path/to/mywebapp** #this directory should have periodicjs in it
+> * **$ npm install periodicjs@latest --prefix ./** #the install process will keep your configuration and files intact, you should always back up (there's a backup extension to make this easy) prior to upgrading
+
+After upgrading your application is automatically restarted if you're running with [PM2](https://github.com/Unitech/pm2). You'll notice upgrading is not done with npm upgrade, this is because npm is used as a deployment mechanism
