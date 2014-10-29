@@ -11,6 +11,8 @@ Periodic's content is organized into three different categories: Content Entitie
 
 ### Compilations
 
+### Assets
+
 ## Content Taxonomy
 
 ### Tags
