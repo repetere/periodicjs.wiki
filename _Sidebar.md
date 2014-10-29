@@ -7,4 +7,5 @@
 * [Extensions](https://github.com/typesettin/periodicjs/wiki/Extensions)
 * [Configuration](https://github.com/typesettin/periodicjs/wiki/Configuration)
 * [Deployments](https://github.com/typesettin/periodicjs/wiki/Deployments)
+* [Development](https://github.com/typesettin/periodicjs/wiki/Development)
 * [FAQ](https://github.com/typesettin/periodicjs/wiki/FAQ)
