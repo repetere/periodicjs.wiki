@@ -2,7 +2,7 @@
 * [Getting Started](https://github.com/typesettin/periodicjs/wiki/Getting-Started)
  * [Installation](https://github.com/typesettin/periodicjs/wiki/Getting-Started#install-with-npm)
  * [Upgrades](https://github.com/typesettin/periodicjs/wiki/Getting-Started#upgrading-periodic)
-* [Content & Data](https://github.com/typesettin/periodicjs/wiki/Content-&-Data) 
+* [Content Management & Data](https://github.com/typesettin/periodicjs/wiki/Content-&-Data) 
  * [Content Entities](https://github.com/typesettin/periodicjs/wiki/Content-&-Data#content-entities) 
  * [Content Taxonomy](https://github.com/typesettin/periodicjs/wiki/Content-&-Data#content-taxonomy) 
  * [Content Types](https://github.com/typesettin/periodicjs/wiki/Content-&-Data#content-types) 
