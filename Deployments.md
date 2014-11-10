@@ -5,13 +5,24 @@ production setup for ubunutu
 1. install compliers on ubuntu: https://help.ubuntu.com/community/InstallingCompilers
 2. install mongodb - http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/ install node https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager  
 3. install node - https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
-4. install pm2 - npm install pm2 -g --unsafe-perm
- 1.  start as a service: pm2 startup ubuntu
-5. install periodic npm install periodicjs
- 1. change cluster mode to fork mode: nano /content/config/process/development.json
+4. install pm2
+```
+npm install pm2 -g --unsafe-perm
+$ pm2 startup ubuntu # start as a service
+```
 6. install nginx
- 1.  updated config default to proxy node port 8786
- 2.  up the limit on open files: https://rtcamp.com/tutorials/linux/increase-open-files-limit/ 
+7. copy ssh keys to server if using ssh, or set up keys for deployments
+ 1. ssh-copy-id -i ~/.ssh/id_rsa.pub user@server
+8. on server, install git, make sure your server has acccess to git repo - https://help.github.com/articles/generating-ssh-keys/#platform-linux
+9. set up environment config 
+```
+mywebapp/periodicjs/content/config/(config.json|environment/[environment].json)
+```
+10. set up npm deployment
+```
+mywebapp/periodicjs/content/config/deployment/ecosystem.json
+```
+11. push changes to github
 
 nginx conf:
 
