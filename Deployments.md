@@ -35,3 +35,8 @@ $ npm run start_prod
 13. nginx conf:
 update your nginx conf to proxy nginx, sample config in `content/config/deployment/periodic.nginx.conf`
 
+14. restart nginx
+```
+$ service nginx restart
+```
+
