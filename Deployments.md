@@ -23,6 +23,15 @@ mywebapp/periodicjs/content/config/(config.json|environment/[environment].json)
 mywebapp/periodicjs/content/config/deployment/ecosystem.json
 ```
 11. push changes to github
-
-nginx conf:
+12. start on prod
+```
+$ npm run deploy_prod
+```
+on server
+```
+$ cd [/path/to/webapp]/current/periodicjs
+$ npm run start_prod
+```
+13. nginx conf:
+update your nginx conf to proxy nginx, sample config in `content/config/deployment/periodic.nginx.conf`
 
