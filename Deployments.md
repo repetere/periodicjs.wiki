@@ -12,7 +12,9 @@ $ pm2 startup ubuntu # start as a service
 ```
 6. install nginx
 7. copy ssh keys to server if using ssh, or set up keys for deployments
- 1. ssh-copy-id -i ~/.ssh/id_rsa.pub user@server
+```
+ $ ssh-copy-id -i ~/.ssh/id_rsa.pub user@server
+```
 8. on server, install git, make sure your server has acccess to git repo - https://help.github.com/articles/generating-ssh-keys/#platform-linux
 9. set up environment config 
 ```
