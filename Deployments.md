@@ -7,7 +7,7 @@ production setup for ubunutu
 3. install node - https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
 4. install pm2
 ```
-npm install pm2 -g --unsafe-perm
+$ npm install pm2 -g --unsafe-perm
 $ pm2 startup ubuntu # start as a service
 ```
 6. install nginx
