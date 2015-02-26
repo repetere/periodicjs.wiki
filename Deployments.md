@@ -4,12 +4,14 @@ production setup for ubunutu
 
 1. install compliers on ubuntu: https://help.ubuntu.com/community/InstallingCompilers
 2. install mongodb - http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/ install node https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager  
+ * install nodejs-legacy on ubuntu `sudo apt-get install nodejs-legacy`
+ * install npm on ubuntu `sudo apt-get install npm`
 3. install node - https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
 4. install pm2
-```
-$ npm install pm2 -g --unsafe-perm
-$ pm2 startup ubuntu # start as a service
-```
+ * `$ npm install pm2 -g --unsafe-perm`
+ * `$ pm2 startup ubuntu # start as a service`
+5. install nodemon
+ * `$ npm install nodemon -g`
 6. install nginx
 7. copy ssh keys to server if using ssh, or set up keys for deployments
 ```
