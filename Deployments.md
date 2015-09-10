@@ -1,5 +1,7 @@
 coming soon
-
+``` 
+npm run deploy dev
+```
 #production setup for ubunutu
 ## On your Server
 1. install compliers on ubuntu: https://help.ubuntu.com/community/InstallingCompilers
